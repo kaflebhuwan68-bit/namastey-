@@ -1,0 +1,7 @@
+{
+  "name": "Namaste Nepali Voice Assistant",
+  "description": "A real-time Nepali conversational app powered by Gemini 2.5 Native Audio. Experience natural voice interactions and instant translations in Nepali.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
